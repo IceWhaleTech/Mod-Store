@@ -44,6 +44,7 @@
     {
         "name": "folio",
         "title": "Folio",
-        "self_hosted_url": "https://zima-release.tkisnnn.pp.ua/meta.json"
+        "version": "v0.0.187-beta.97",
+        "url": "https://github.com/IceWhaleTech/Mod-Store/releases/download/folio-v0.0.187-beta.97/folio.raw"
     }
 ]
