@@ -37,14 +37,32 @@
         "url": "https://cdn.jsdelivr.net/gh/IceWhaleTech/undelit@main/undelit.raw"
     },
     {
-        "name":"mobile_backup",
+        "name": "mobile_backup",
         "title": "Mobile Backup",
-        "self_hosted_url":"https://casaos.oss-cn-shanghai.aliyuncs.com/IceWhaleTech/icewhale_backup/releases/download/mobile_backup.json"
+        "self_hosted_url": "https://casaos.oss-cn-shanghai.aliyuncs.com/IceWhaleTech/icewhale_backup/releases/download/mobile_backup.json"
     },
     {
         "name": "folio",
         "title": "Folio",
         "version": "v0.0.187-beta.97",
         "url": "https://github.com/IceWhaleTech/Mod-Store/releases/download/folio-v0.0.187-beta.97/folio.raw"
+    },
+    {
+        "name": "folio-collection",
+        "title": "Folio Collection",
+        "version": "v0.0.187-beta.105",
+        "url": "https://github.com/IceWhaleTech/Mod-Store/releases/download/folio-v0.0.187-beta.105/folio-collection.raw"
+    },
+    {
+        "name": "folio-wiki",
+        "title": "Folio Wiki",
+        "version": "v0.0.187-beta.105",
+        "url": "https://github.com/IceWhaleTech/Mod-Store/releases/download/folio-v0.0.187-beta.105/folio-wiki.raw"
+    },
+    {
+        "name": "folio-hana",
+        "title": "Folio Hana",
+        "version": "v0.0.187-beta.105",
+        "url": "https://github.com/IceWhaleTech/Mod-Store/releases/download/folio-v0.0.187-beta.105/folio-hana.raw"
     }
 ]
