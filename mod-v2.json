@@ -22,6 +22,11 @@
         "repo": "chicohaager/cron"
     },
     {
+        "name": "zima-nut",
+        "title": "zima-nut (UPS power-loss protection)",
+        "repo": "morgunovtech/zima-nut"
+    },
+    {
         "name": "manticore",
         "title": "manticore",
         "url": "https://cdn.jsdelivr.net/gh/IceWhaleTech/manticore@main/manticore.raw"
