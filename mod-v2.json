@@ -50,19 +50,19 @@
     {
         "name": "zimaos-collection",
         "title": "ZimaOS Collection",
-        "version": "v0.0.187-beta.107",
-        "url": "https://github.com/IceWhaleTech/Mod-Store/releases/download/folio-v0.0.187-beta.107/zimaos-collection.raw"
+        "version": "v0.0.187-beta.108",
+        "url": "https://github.com/IceWhaleTech/Mod-Store/releases/download/folio-v0.0.187-beta.108/zimaos-collection.raw"
     },
     {
         "name": "zimaos-wiki",
         "title": "ZimaOS Wiki",
-        "version": "v0.0.187-beta.107",
-        "url": "https://github.com/IceWhaleTech/Mod-Store/releases/download/folio-v0.0.187-beta.107/zimaos-wiki.raw"
+        "version": "v0.0.187-beta.108",
+        "url": "https://github.com/IceWhaleTech/Mod-Store/releases/download/folio-v0.0.187-beta.108/zimaos-wiki.raw"
     },
     {
         "name": "zimaos-agent",
         "title": "ZimaOS Agent",
-        "version": "v0.0.187-beta.107",
-        "url": "https://github.com/IceWhaleTech/Mod-Store/releases/download/folio-v0.0.187-beta.107/zimaos-agent.raw"
+        "version": "v0.0.187-beta.108",
+        "url": "https://github.com/IceWhaleTech/Mod-Store/releases/download/folio-v0.0.187-beta.108/zimaos-agent.raw"
     }
 ]
