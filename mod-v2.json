@@ -56,13 +56,13 @@
     {
         "name": "zimaos-wiki",
         "title": "ZimaOS Wiki",
-        "version": "v0.0.187-beta.108",
-        "url": "https://github.com/IceWhaleTech/Mod-Store/releases/download/folio-v0.0.187-beta.108/zimaos-wiki.raw"
+        "version": "v0.0.187-beta.111",
+        "url": "https://github.com/IceWhaleTech/Mod-Store/releases/download/folio-v0.0.187-beta.111/zimaos-wiki.raw"
     },
     {
         "name": "zimaos-agent",
         "title": "ZimaOS Agent",
-        "version": "v0.0.187-beta.108",
-        "url": "https://github.com/IceWhaleTech/Mod-Store/releases/download/folio-v0.0.187-beta.108/zimaos-agent.raw"
+        "version": "v0.0.187-beta.111",
+        "url": "https://github.com/IceWhaleTech/Mod-Store/releases/download/folio-v0.0.187-beta.111/zimaos-agent.raw"
     }
 ]
