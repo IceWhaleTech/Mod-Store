@@ -64,5 +64,10 @@
         "title": "ZimaOS Agent",
         "version": "v0.0.187-beta.111",
         "url": "https://github.com/IceWhaleTech/Mod-Store/releases/download/folio-v0.0.187-beta.111/zimaos-agent.raw"
+    },
+    {
+        "name": "tidyhome",
+        "title": "TidyHome",
+        "repo": "morgunovtech/tidyhome"
     }
 ]
